@@ -7,7 +7,7 @@ use validator::Validate;
 pub struct Credentials {
     #[validate(length(min = 5))]
     pub username: String,
-    #[validate(length(min = 5))]
+    #[validate(length(min = 12))]
     pub password: String,
 }
 
