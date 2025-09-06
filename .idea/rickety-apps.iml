@@ -14,6 +14,8 @@
       <sourceFolder url="file://$MODULE_DIR$/common/src" isTestSource="false" />
       <sourceFolder url="file://$MODULE_DIR$/server/src" isTestSource="false" />
       <sourceFolder url="file://$MODULE_DIR$/modules/tasks/src" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/modules_2/graph/entities/src" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/modules_2/graph/view/src" isTestSource="false" />
       <excludeFolder url="file://$MODULE_DIR$/leptos-app/target" />
       <excludeFolder url="file://$MODULE_DIR$/target" />
     </content>

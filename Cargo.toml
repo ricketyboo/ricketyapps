@@ -15,7 +15,7 @@ panic = "abort"
 
 [workspace]
 resolver = "2"
-members = ["app", "modules/*", "server"]
+members = ["app", "modules/*", "modules_2/*/*", "server"]
 
 [workspace.dependencies]
 auth = { path = "modules/auth" }
